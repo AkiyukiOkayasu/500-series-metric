@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="297mm" height="210mm" viewBox="0 0 297 210" font-family="Helvetica,Arial,sans-serif" fill="none" stroke="#173349" stroke-width=".35">
+<rect x="0" y="0" width="297" height="210" fill="white" stroke="none"/>
+<text transform="translate(10 12) rotate(0)" font-size="5.3" fill="#163047" stroke="none" text-anchor="start">500 SERIES   /   FRONT PANEL</text>
+<text transform="translate(285 12) rotate(0)" font-size="3.4" fill="#00716c" stroke="none" text-anchor="end">MM     /     A.5      •      M01</text>
+<path d="M10 17L287 17" stroke="#00716c" stroke-width="0.6"/>
+<path d="M10 193L287 193" stroke="#173349" stroke-width="0.32"/>
+<text transform="translate(10 201) rotate(0)" font-size="2.9" fill="#163047" stroke="none" text-anchor="start">MECHANICAL REFERENCE    /    NOMINAL DIMENSIONS    •    mm    /    A4    /    1:1 AT 100% UNLESS NOTED</text>
+<text transform="translate(287 201) rotate(0)" font-size="3" fill="#163047" stroke="none" text-anchor="end">2026-12-24</text>
+<rect x="55" y="35" width="37.8" height="133.4" fill="none" stroke="#173349"/>
+<rect x="127" y="35" width="3" height="133.4" fill="#e3edf0" stroke="#173349"/>
+<circle cx="73.9" cy="164.4" r="2.9" fill="white"/>
+<circle cx="73.9" cy="164.4" r="1.6" fill="white"/>
+<path d="M70.0 164.4L77.80000000000001 164.4" stroke="#00716c" stroke-width="0.16"/>
+<path d="M73.9 160.5L73.9 168.3" stroke="#00716c" stroke-width="0.16"/>
+<circle cx="73.9" cy="39.0" r="2.9" fill="white"/>
+<circle cx="73.9" cy="39.0" r="1.6" fill="white"/>
+<path d="M70.0 39.0L77.80000000000001 39.0" stroke="#00716c" stroke-width="0.16"/>
+<path d="M73.9 35.1L73.9 42.9" stroke="#00716c" stroke-width="0.16"/>
+<circle cx="63.7" cy="140.4" r="1.7" fill="white"/>
+<path d="M61.0 140.4L66.4 140.4" stroke="#00716c" stroke-width="0.16"/>
+<path d="M63.7 137.70000000000002L63.7 143.1" stroke="#00716c" stroke-width="0.16"/>
+<circle cx="63.7" cy="75.4" r="1.7" fill="white"/>
+<path d="M61.0 75.4L66.4 75.4" stroke="#00716c" stroke-width="0.16"/>
+<path d="M63.7 72.7L63.7 78.10000000000001" stroke="#00716c" stroke-width="0.16"/>
+<path d="M55 35L55 25" stroke="#00716c" stroke-width="0.19"/>
+<path d="M54 27L56 25" stroke="#00716c" stroke-width="0.19"/>
+<path d="M92.8 35L92.8 25" stroke="#00716c" stroke-width="0.19"/>
+<path d="M91.8 27L93.8 25" stroke="#00716c" stroke-width="0.19"/>
+<path d="M55 26L92.8 26" stroke="#00716c" stroke-width="0.19"/>
+<text transform="translate(73.9 24.7) rotate(0)" font-size="3" fill="#00716c" stroke="none" text-anchor="middle">37.8</text>
+<path d="M55 168.4L55 182" stroke="#00716c" stroke-width="0.19"/>
+<path d="M54 182L56 180" stroke="#00716c" stroke-width="0.19"/>
+<path d="M73.9 168.4L73.9 182" stroke="#00716c" stroke-width="0.19"/>
+<path d="M72.9 182L74.9 180" stroke="#00716c" stroke-width="0.19"/>
+<path d="M55 181L73.9 181" stroke="#00716c" stroke-width="0.19"/>
+<text transform="translate(64.45 179.7) rotate(0)" font-size="3" fill="#00716c" stroke="none" text-anchor="middle">18.9</text>
+<path d="M55 35L26 35" stroke="#00716c" stroke-width="0.19"/>
+<path d="M28 34L26 36" stroke="#00716c" stroke-width="0.19"/>
+<path d="M55 168.4L26 168.4" stroke="#00716c" stroke-width="0.19"/>
+<path d="M28 167.4L26 169.4" stroke="#00716c" stroke-width="0.19"/>
+<path d="M27 35L27 168.4" stroke="#00716c" stroke-width="0.19"/>
+<text transform="translate(25.7 101.7) rotate(-90)" font-size="3" fill="#00716c" stroke="none" text-anchor="middle">133.4</text>
+<path d="M55 39L39 39" stroke="#00716c" stroke-width="0.19"/>
+<path d="M41 38L39 40" stroke="#00716c" stroke-width="0.19"/>
+<path d="M55 164.4L39 164.4" stroke="#00716c" stroke-width="0.19"/>
+<path d="M41 163.4L39 165.4" stroke="#00716c" stroke-width="0.19"/>
+<path d="M40 39L40 164.4" stroke="#00716c" stroke-width="0.19"/>
+<text transform="translate(38.7 101.7) rotate(-90)" font-size="3" fill="#00716c" stroke="none" text-anchor="middle">125.4</text>
+<path d="M92.8 75.4L104 75.4" stroke="#00716c" stroke-width="0.19"/>
+<path d="M104 74.4L102 76.4" stroke="#00716c" stroke-width="0.19"/>
+<path d="M92.8 140.4L104 140.4" stroke="#00716c" stroke-width="0.19"/>
+<path d="M104 139.4L102 141.4" stroke="#00716c" stroke-width="0.19"/>
+<path d="M103 75.4L103 140.4" stroke="#00716c" stroke-width="0.19"/>
+<text transform="translate(101.7 107.9) rotate(-90)" font-size="3" fill="#00716c" stroke="none" text-anchor="middle">(65)</text>
+<text transform="translate(82 163) rotate(0)" font-size="3.25" fill="#163047" stroke="none" text-anchor="start">A</text>
+<text transform="translate(82 37.599999999999994) rotate(0)" font-size="3.25" fill="#163047" stroke="none" text-anchor="start">A</text>
+<text transform="translate(82 139) rotate(0)" font-size="3.25" fill="#163047" stroke="none" text-anchor="start">B</text>
+<text transform="translate(82 74) rotate(0)" font-size="3.25" fill="#163047" stroke="none" text-anchor="start">B</text>
+<path d="M127 168.4L127 181" stroke="#00716c" stroke-width="0.19"/>
+<path d="M126 181L128 179" stroke="#00716c" stroke-width="0.19"/>
+<path d="M130 168.4L130 181" stroke="#00716c" stroke-width="0.19"/>
+<path d="M129 181L131 179" stroke="#00716c" stroke-width="0.19"/>
+<path d="M127 180L130 180" stroke="#00716c" stroke-width="0.19"/>
+<text transform="translate(128.5 178.7) rotate(0)" font-size="3" fill="#00716c" stroke="none" text-anchor="middle">3</text>
+<path d="M40 39L73.9 39" stroke="#00716c" stroke-width="0.16"/>
+<path d="M40 164.4L73.9 164.4" stroke="#00716c" stroke-width="0.16"/>
+<path d="M63.7 75.4L103 75.4" stroke="#00716c" stroke-width="0.16"/>
+<path d="M63.7 140.4L103 140.4" stroke="#00716c" stroke-width="0.16"/>
+<path d="M63.7 70L63.7 174" stroke="#00716c" stroke-width=".16" stroke-dasharray="6 1 1 1"/>
+<path d="M73.9 34L73.9 181" stroke="#00716c" stroke-width=".16" stroke-dasharray="6 1 1 1"/>
+<path d="M55 168.4L55 175" stroke="#00716c" stroke-width="0.19"/>
+<path d="M54 175L56 173" stroke="#00716c" stroke-width="0.19"/>
+<path d="M63.7 168.4L63.7 175" stroke="#00716c" stroke-width="0.19"/>
+<path d="M62.7 175L64.7 173" stroke="#00716c" stroke-width="0.19"/>
+<path d="M55 174L63.7 174" stroke="#00716c" stroke-width="0.19"/>
+<text transform="translate(59.35 172.7) rotate(0)" font-size="3" fill="#00716c" stroke="none" text-anchor="middle">8.7</text>
+<path d="M92.8 140.4L104 140.4" stroke="#00716c" stroke-width="0.19"/>
+<path d="M104 139.4L102 141.4" stroke="#00716c" stroke-width="0.19"/>
+<path d="M92.8 168.4L104 168.4" stroke="#00716c" stroke-width="0.19"/>
+<path d="M104 167.4L102 169.4" stroke="#00716c" stroke-width="0.19"/>
+<path d="M103 140.4L103 168.4" stroke="#00716c" stroke-width="0.19"/>
+<text transform="translate(101.7 154.4) rotate(-90)" font-size="3" fill="#00716c" stroke="none" text-anchor="middle">28</text>
+<path d="M92.8 75.4L115 75.4" stroke="#00716c" stroke-width="0.19"/>
+<path d="M115 74.4L113 76.4" stroke="#00716c" stroke-width="0.19"/>
+<path d="M92.8 168.4L115 168.4" stroke="#00716c" stroke-width="0.19"/>
+<path d="M115 167.4L113 169.4" stroke="#00716c" stroke-width="0.19"/>
+<path d="M114 75.4L114 168.4" stroke="#00716c" stroke-width="0.19"/>
+<text transform="translate(112.7 121.9) rotate(-90)" font-size="3" fill="#00716c" stroke="none" text-anchor="middle">93</text>
+<path d="M50 101.7L97 101.7" stroke="#00716c" stroke-width=".16" stroke-dasharray="6 1 1 1"/>
+<text transform="translate(79 100) rotate(0)" font-size="2.9" fill="#00716c" stroke="none" text-anchor="start">CL 66.7</text>
+<text transform="translate(155 134) rotate(0)" font-size="3.2" fill="#00716c" stroke="none" text-anchor="start">B MIDPOINT    Y 60.5    /    6.2 BELOW PANEL CENTRE</text>
+<path d="M55 164.4L39 164.4" stroke="#00716c" stroke-width="0.19"/>
+<path d="M41 163.4L39 165.4" stroke="#00716c" stroke-width="0.19"/>
+<path d="M55 168.4L39 168.4" stroke="#00716c" stroke-width="0.19"/>
+<path d="M41 167.4L39 169.4" stroke="#00716c" stroke-width="0.19"/>
+<path d="M40 164.4L40 168.4" stroke="#00716c" stroke-width="0.19"/>
+<text transform="translate(38.7 166.4) rotate(-90)" font-size="3" fill="#00716c" stroke="none" text-anchor="middle">4</text>
+<path d="M127 36.1 L128.4955 37.4H130" stroke-width=".2" stroke-dasharray=".6 .4"/>
+<path d="M127 41.9 L128.4955 40.6H130" stroke-width=".2" stroke-dasharray=".6 .4"/>
+<path d="M127 161.5 L128.4955 162.8H130" stroke-width=".2" stroke-dasharray=".6 .4"/>
+<path d="M127 167.3 L128.4955 166.0H130" stroke-width=".2" stroke-dasharray=".6 .4"/>
+<path d="M127 73.7 L128.4955 73.7H130" stroke-width=".2" stroke-dasharray=".6 .4"/>
+<path d="M127 77.10000000000001 L128.4955 77.10000000000001H130" stroke-width=".2" stroke-dasharray=".6 .4"/>
+<path d="M127 138.70000000000002 L128.4955 138.70000000000002H130" stroke-width=".2" stroke-dasharray=".6 .4"/>
+<path d="M127 142.1 L128.4955 142.1H130" stroke-width=".2" stroke-dasharray=".6 .4"/>
+<path d="M76.8 39L98 30" stroke="#00716c" stroke-width="0.22"/>
+<path d="M98 30L103 30" stroke="#00716c" stroke-width="0.22"/>
+<circle cx="76.8" cy="39" r=".52" fill="#00716c" stroke="none"/>
+<text transform="translate(104 31) rotate(0)" font-size="3" fill="#00716c" stroke="none" text-anchor="start">2× Ø3.2</text>
+<path d="M65.4 75.4L98 60" stroke="#00716c" stroke-width="0.22"/>
+<path d="M98 60L103 60" stroke="#00716c" stroke-width="0.22"/>
+<circle cx="65.4" cy="75.4" r=".52" fill="#00716c" stroke="none"/>
+<text transform="translate(104 61) rotate(0)" font-size="3" fill="#00716c" stroke="none" text-anchor="start">2× Ø3.4</text>
+<text transform="translate(155 39) rotate(0)" font-size="3.2" fill="#00716c" stroke="none" text-anchor="start">FRONT VIEW    /    Z RIGHT, Y UP</text>
+<text transform="translate(155 45) rotate(0)" font-size="3.2" fill="#173349" stroke="none" text-anchor="start">Origin at lower left     •     X = 0 at rear face</text>
+<text transform="translate(155 51) rotate(0)" font-size="3.2" fill="#173349" stroke="none" text-anchor="start">Al 5052    /    anodized    /    t 3.0</text>
+<text transform="translate(155 70) rotate(0)" font-size="3.2" fill="#00716c" stroke="none" text-anchor="start">A    /    RACK    •    2 PLACES</text>
+<text transform="translate(155 76) rotate(0)" font-size="3.2" fill="#173349" stroke="none" text-anchor="start">Z 18.9     Y 4.0, 129.4</text>
+<text transform="translate(155 82) rotate(0)" font-size="3.2" fill="#173349" stroke="none" text-anchor="start">Ø3.2 THRU    /    CSK Ø5.8 × 82°</text>
+<text transform="translate(155 88) rotate(0)" font-size="3.2" fill="#173349" stroke="none" text-anchor="start">#4-40 flat head    /    flush with front face</text>
+<text transform="translate(155 106) rotate(0)" font-size="3.2" fill="#00716c" stroke="none" text-anchor="start">B    /    TRAY    •    2 PLACES</text>
+<text transform="translate(155 112) rotate(0)" font-size="3.2" fill="#173349" stroke="none" text-anchor="start">Z 8.7     Y 28.0, 93.0</text>
+<text transform="translate(155 118) rotate(0)" font-size="3.2" fill="#173349" stroke="none" text-anchor="start">Ø3.4 THRU    /    NO COUNTERSINK</text>
+<text transform="translate(155 124) rotate(0)" font-size="3.2" fill="#173349" stroke="none" text-anchor="start">M3 × 8 socket head    /    washer + nut at rear</text>
+<text transform="translate(155 151) rotate(0)" font-size="3.2" fill="#00716c" stroke="none" text-anchor="start">FINISH</text>
+<text transform="translate(155 157) rotate(0)" font-size="3.2" fill="#173349" stroke="none" text-anchor="start">Countersink A only, from front face.</text>
+<text transform="translate(155 163) rotate(0)" font-size="3.2" fill="#173349" stroke="none" text-anchor="start">Confirm seat geometry with actual hardware.</text>
+</svg>

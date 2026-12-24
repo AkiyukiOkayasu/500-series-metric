@@ -1,0 +1,171 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="297mm" height="210mm" viewBox="0 0 297 210" font-family="Helvetica,Arial,sans-serif" fill="none" stroke="#173349" stroke-width=".35">
+<rect x="0" y="0" width="297" height="210" fill="white" stroke="none"/>
+<text transform="translate(10 12) rotate(0)" font-size="5.3" fill="#163047" stroke="none" text-anchor="start">500 SERIES   /   MODULE TRAY</text>
+<text transform="translate(285 12) rotate(0)" font-size="3.4" fill="#00716c" stroke="none" text-anchor="end">MM     /     A.5      •      M02</text>
+<path d="M10 17L287 17" stroke="#00716c" stroke-width="0.6"/>
+<path d="M10 193L287 193" stroke="#173349" stroke-width="0.32"/>
+<text transform="translate(10 201) rotate(0)" font-size="2.9" fill="#163047" stroke="none" text-anchor="start">MECHANICAL REFERENCE    /    NOMINAL DIMENSIONS    •    mm    /    A4    /    1:1 AT 100% UNLESS NOTED</text>
+<text transform="translate(287 201) rotate(0)" font-size="3" fill="#163047" stroke="none" text-anchor="end">2026-12-24</text>
+<rect x="36" y="44" width="142" height="114" fill="none" stroke="#173349"/>
+<rect x="36" y="66.7" width="1.8" height="16" fill="#dcebec" stroke="#173349"/>
+<rect x="35.7" y="65.7" width="2.3" height="1" fill="white" stroke="none"/>
+<path d="M36 65.7L38 65.7" stroke="#173349" stroke-width="0.32"/>
+<path d="M38 65.7L38 66.7" stroke="#173349" stroke-width="0.32"/>
+<path d="M38 66.7L36 66.7" stroke="#173349" stroke-width="0.32"/>
+<rect x="35.7" y="82.7" width="2.3" height="1" fill="white" stroke="none"/>
+<path d="M36 82.7L38 82.7" stroke="#173349" stroke-width="0.32"/>
+<path d="M38 82.7L38 83.7" stroke="#173349" stroke-width="0.32"/>
+<path d="M38 83.7L36 83.7" stroke="#173349" stroke-width="0.32"/>
+<rect x="36" y="131.7" width="1.8" height="16" fill="#dcebec" stroke="#173349"/>
+<rect x="35.7" y="130.7" width="2.3" height="1" fill="white" stroke="none"/>
+<path d="M36 130.7L38 130.7" stroke="#173349" stroke-width="0.32"/>
+<path d="M38 130.7L38 131.7" stroke="#173349" stroke-width="0.32"/>
+<path d="M38 131.7L36 131.7" stroke="#173349" stroke-width="0.32"/>
+<rect x="35.7" y="147.7" width="2.3" height="1" fill="white" stroke="none"/>
+<path d="M36 147.7L38 147.7" stroke="#173349" stroke-width="0.32"/>
+<path d="M38 147.7L38 148.7" stroke="#173349" stroke-width="0.32"/>
+<path d="M38 148.7L36 148.7" stroke="#173349" stroke-width="0.32"/>
+<circle cx="91" cy="52" r="2.11" fill="white"/>
+<path d="M87.89 52L94.11 52" stroke="#00716c" stroke-width="0.16"/>
+<path d="M91 48.89L91 55.11" stroke="#00716c" stroke-width="0.16"/>
+<circle cx="91" cy="150" r="2.11" fill="white"/>
+<path d="M87.89 150L94.11 150" stroke="#00716c" stroke-width="0.16"/>
+<path d="M91 146.89L91 153.11" stroke="#00716c" stroke-width="0.16"/>
+<circle cx="171" cy="52" r="2.11" fill="white"/>
+<path d="M167.89 52L174.11 52" stroke="#00716c" stroke-width="0.16"/>
+<path d="M171 48.89L171 55.11" stroke="#00716c" stroke-width="0.16"/>
+<circle cx="171" cy="150" r="2.11" fill="white"/>
+<path d="M167.89 150L174.11 150" stroke="#00716c" stroke-width="0.16"/>
+<path d="M171 146.89L171 153.11" stroke="#00716c" stroke-width="0.16"/>
+<path d="M36 44L36 24" stroke="#00716c" stroke-width="0.19"/>
+<path d="M35 26L37 24" stroke="#00716c" stroke-width="0.19"/>
+<path d="M178 44L178 24" stroke="#00716c" stroke-width="0.19"/>
+<path d="M177 26L179 24" stroke="#00716c" stroke-width="0.19"/>
+<path d="M36 25L178 25" stroke="#00716c" stroke-width="0.19"/>
+<text transform="translate(107.0 23.7) rotate(0)" font-size="3" fill="#00716c" stroke="none" text-anchor="middle">142</text>
+<path d="M36 44L36 34" stroke="#00716c" stroke-width="0.19"/>
+<path d="M35 36L37 34" stroke="#00716c" stroke-width="0.19"/>
+<path d="M91 44L91 34" stroke="#00716c" stroke-width="0.19"/>
+<path d="M90 36L92 34" stroke="#00716c" stroke-width="0.19"/>
+<path d="M36 35L91 35" stroke="#00716c" stroke-width="0.19"/>
+<text transform="translate(63.5 33.7) rotate(0)" font-size="3" fill="#00716c" stroke="none" text-anchor="middle">55</text>
+<path d="M91 44L91 34" stroke="#00716c" stroke-width="0.19"/>
+<path d="M90 36L92 34" stroke="#00716c" stroke-width="0.19"/>
+<path d="M171 44L171 34" stroke="#00716c" stroke-width="0.19"/>
+<path d="M170 36L172 34" stroke="#00716c" stroke-width="0.19"/>
+<path d="M91 35L171 35" stroke="#00716c" stroke-width="0.19"/>
+<text transform="translate(131.0 33.7) rotate(0)" font-size="3" fill="#00716c" stroke="none" text-anchor="middle">80</text>
+<path d="M36 44L13 44" stroke="#00716c" stroke-width="0.19"/>
+<path d="M15 43L13 45" stroke="#00716c" stroke-width="0.19"/>
+<path d="M36 158L13 158" stroke="#00716c" stroke-width="0.19"/>
+<path d="M15 157L13 159" stroke="#00716c" stroke-width="0.19"/>
+<path d="M14 44L14 158" stroke="#00716c" stroke-width="0.19"/>
+<text transform="translate(12.7 101.0) rotate(-90)" font-size="3" fill="#00716c" stroke="none" text-anchor="middle">114</text>
+<path d="M36 52L24 52" stroke="#00716c" stroke-width="0.19"/>
+<path d="M26 51L24 53" stroke="#00716c" stroke-width="0.19"/>
+<path d="M36 150L24 150" stroke="#00716c" stroke-width="0.19"/>
+<path d="M26 149L24 151" stroke="#00716c" stroke-width="0.19"/>
+<path d="M25 52L25 150" stroke="#00716c" stroke-width="0.19"/>
+<text transform="translate(23.7 101.0) rotate(-90)" font-size="3" fill="#00716c" stroke="none" text-anchor="middle">98</text>
+<path d="M36 150L24 150" stroke="#00716c" stroke-width="0.19"/>
+<path d="M26 149L24 151" stroke="#00716c" stroke-width="0.19"/>
+<path d="M36 158L24 158" stroke="#00716c" stroke-width="0.19"/>
+<path d="M26 157L24 159" stroke="#00716c" stroke-width="0.19"/>
+<path d="M25 150L25 158" stroke="#00716c" stroke-width="0.19"/>
+<text transform="translate(23.7 154.0) rotate(-90)" font-size="3" fill="#00716c" stroke="none" text-anchor="middle">8</text>
+<path d="M91 35L91 52" stroke="#00716c" stroke-width="0.16"/>
+<path d="M171 35L171 52" stroke="#00716c" stroke-width="0.16"/>
+<path d="M25 52L91 52" stroke="#00716c" stroke-width="0.16"/>
+<path d="M25 150L91 150" stroke="#00716c" stroke-width="0.16"/>
+<path d="M171 150L171 165" stroke="#00716c" stroke-width="0.19"/>
+<path d="M170 165L172 163" stroke="#00716c" stroke-width="0.19"/>
+<path d="M178 150L178 165" stroke="#00716c" stroke-width="0.19"/>
+<path d="M177 165L179 163" stroke="#00716c" stroke-width="0.19"/>
+<path d="M171 164L178 164" stroke="#00716c" stroke-width="0.19"/>
+<text transform="translate(174.5 162.7) rotate(0)" font-size="3" fill="#00716c" stroke="none" text-anchor="middle">(7)</text>
+<path d="M92.2 53.2L110 74" stroke="#00716c" stroke-width="0.22"/>
+<path d="M110 74L115 74" stroke="#00716c" stroke-width="0.22"/>
+<circle cx="92.2" cy="53.2" r=".52" fill="#00716c" stroke="none"/>
+<text transform="translate(116 75) rotate(0)" font-size="3" fill="#00716c" stroke="none" text-anchor="start">4× Ø4.22 +0.08 / 0</text>
+<rect x="192" y="44" width="1" height="114" fill="#dcebec" stroke="#173349"/>
+<rect x="192" y="66.7" width="12" height="16" fill="#eaf2f4" stroke="#173349"/>
+<circle cx="199" cy="74.7" r="1.7" fill="white"/>
+<path d="M196.3 74.7L201.7 74.7" stroke="#00716c" stroke-width="0.16"/>
+<path d="M199 72.0L199 77.4" stroke="#00716c" stroke-width="0.16"/>
+<rect x="192" y="131.7" width="12" height="16" fill="#eaf2f4" stroke="#173349"/>
+<circle cx="199" cy="139.7" r="1.7" fill="white"/>
+<path d="M196.3 139.7L201.7 139.7" stroke="#00716c" stroke-width="0.16"/>
+<path d="M199 137.0L199 142.39999999999998" stroke="#00716c" stroke-width="0.16"/>
+<path d="M192 66.7L192 53" stroke="#00716c" stroke-width="0.19"/>
+<path d="M191 55L193 53" stroke="#00716c" stroke-width="0.19"/>
+<path d="M204 66.7L204 53" stroke="#00716c" stroke-width="0.19"/>
+<path d="M203 55L205 53" stroke="#00716c" stroke-width="0.19"/>
+<path d="M192 54L204 54" stroke="#00716c" stroke-width="0.19"/>
+<text transform="translate(198.0 52.7) rotate(0)" font-size="3" fill="#00716c" stroke="none" text-anchor="middle">12</text>
+<path d="M204 66.7L215 66.7" stroke="#00716c" stroke-width="0.19"/>
+<path d="M215 65.7L213 67.7" stroke="#00716c" stroke-width="0.19"/>
+<path d="M204 82.7L215 82.7" stroke="#00716c" stroke-width="0.19"/>
+<path d="M215 81.7L213 83.7" stroke="#00716c" stroke-width="0.19"/>
+<path d="M214 66.7L214 82.7" stroke="#00716c" stroke-width="0.19"/>
+<text transform="translate(212.7 74.7) rotate(-90)" font-size="3" fill="#00716c" stroke="none" text-anchor="middle">2× 16</text>
+<path d="M199 74.7L183 74.7" stroke="#00716c" stroke-width="0.19"/>
+<path d="M185 73.7L183 75.7" stroke="#00716c" stroke-width="0.19"/>
+<path d="M199 139.7L183 139.7" stroke="#00716c" stroke-width="0.19"/>
+<path d="M185 138.7L183 140.7" stroke="#00716c" stroke-width="0.19"/>
+<path d="M184 74.7L184 139.7" stroke="#00716c" stroke-width="0.19"/>
+<text transform="translate(182.7 107.19999999999999) rotate(-90)" font-size="3" fill="#00716c" stroke="none" text-anchor="middle">(65)</text>
+<path d="M204 74.7L219 74.7" stroke="#00716c" stroke-width="0.19"/>
+<path d="M219 73.7L217 75.7" stroke="#00716c" stroke-width="0.19"/>
+<path d="M204 158L219 158" stroke="#00716c" stroke-width="0.19"/>
+<path d="M219 157L217 159" stroke="#00716c" stroke-width="0.19"/>
+<path d="M218 74.7L218 158" stroke="#00716c" stroke-width="0.19"/>
+<text transform="translate(216.7 116.35) rotate(-90)" font-size="3" fill="#00716c" stroke="none" text-anchor="middle">83.3</text>
+<path d="M199 139.7L183 139.7" stroke="#00716c" stroke-width="0.19"/>
+<path d="M185 138.7L183 140.7" stroke="#00716c" stroke-width="0.19"/>
+<path d="M199 158L183 158" stroke="#00716c" stroke-width="0.19"/>
+<path d="M185 157L183 159" stroke="#00716c" stroke-width="0.19"/>
+<path d="M184 139.7L184 158" stroke="#00716c" stroke-width="0.19"/>
+<text transform="translate(182.7 148.85) rotate(-90)" font-size="3" fill="#00716c" stroke="none" text-anchor="middle">18.3</text>
+<path d="M204 139.7L214 139.7" stroke="#00716c" stroke-width="0.19"/>
+<path d="M214 138.7L212 140.7" stroke="#00716c" stroke-width="0.19"/>
+<path d="M204 147.7L214 147.7" stroke="#00716c" stroke-width="0.19"/>
+<path d="M214 146.7L212 148.7" stroke="#00716c" stroke-width="0.19"/>
+<path d="M213 139.7L213 147.7" stroke="#00716c" stroke-width="0.19"/>
+<text transform="translate(211.7 143.7) rotate(-90)" font-size="3" fill="#00716c" stroke="none" text-anchor="middle">8</text>
+<path d="M204 147.7L214 147.7" stroke="#00716c" stroke-width="0.19"/>
+<path d="M214 146.7L212 148.7" stroke="#00716c" stroke-width="0.19"/>
+<path d="M204 158L214 158" stroke="#00716c" stroke-width="0.19"/>
+<path d="M214 157L212 159" stroke="#00716c" stroke-width="0.19"/>
+<path d="M213 147.7L213 158" stroke="#00716c" stroke-width="0.19"/>
+<text transform="translate(211.7 152.85) rotate(-90)" font-size="3" fill="#00716c" stroke="none" text-anchor="middle">(10.3)</text>
+<path d="M192 139.7L192 166" stroke="#00716c" stroke-width="0.19"/>
+<path d="M191 166L193 164" stroke="#00716c" stroke-width="0.19"/>
+<path d="M199 139.7L199 166" stroke="#00716c" stroke-width="0.19"/>
+<path d="M198 166L200 164" stroke="#00716c" stroke-width="0.19"/>
+<path d="M192 165L199 165" stroke="#00716c" stroke-width="0.19"/>
+<text transform="translate(195.5 163.7) rotate(0)" font-size="3" fill="#00716c" stroke="none" text-anchor="middle">7</text>
+<path d="M37.9 66.2L55 84" stroke="#00716c" stroke-width="0.22"/>
+<path d="M55 84L60 84" stroke="#00716c" stroke-width="0.22"/>
+<circle cx="37.9" cy="66.2" r=".52" fill="#00716c" stroke="none"/>
+<text transform="translate(61 85) rotate(0)" font-size="3" fill="#00716c" stroke="none" text-anchor="start">4× 2 DEEP × 1 WIDE</text>
+<path d="M201 74.7L201 97" stroke="#00716c" stroke-width="0.22"/>
+<path d="M201 97L206 97" stroke="#00716c" stroke-width="0.22"/>
+<circle cx="201" cy="74.7" r=".52" fill="#00716c" stroke="none"/>
+<text transform="translate(207 98) rotate(0)" font-size="3" fill="#00716c" stroke="none" text-anchor="start">2× Ø3.4</text>
+<text transform="translate(222 43) rotate(0)" font-size="3.2" fill="#00716c" stroke="none" text-anchor="start">FRONT VIEW</text>
+<text transform="translate(222 49) rotate(0)" font-size="3.2" fill="#173349" stroke="none" text-anchor="start">2 × 12 × 16</text>
+<text transform="translate(222 55) rotate(0)" font-size="3.2" fill="#173349" stroke="none" text-anchor="start">Ø3.4 THRU</text>
+<text transform="translate(222 61) rotate(0)" font-size="3.2" fill="#173349" stroke="none" text-anchor="start">Z 7 from outer face</text>
+<text transform="translate(222 67) rotate(0)" font-size="3.2" fill="#173349" stroke="none" text-anchor="start">Y 18.3 / 83.3</text>
+<text transform="translate(222 85) rotate(0)" font-size="3.2" fill="#00716c" stroke="none" text-anchor="start">BENDS    /    90°</text>
+<text transform="translate(222 91) rotate(0)" font-size="3.2" fill="#173349" stroke="none" text-anchor="start">R0.8 IN    R1.8 OUT</text>
+<text transform="translate(222 97) rotate(0)" font-size="3.2" fill="#173349" stroke="none" text-anchor="start">4 reliefs 2 × 1</text>
+<text transform="translate(222 117) rotate(0)" font-size="3.2" fill="#00716c" stroke="none" text-anchor="start">4 × Ø4.22 THRU</text>
+<text transform="translate(222 123) rotate(0)" font-size="3.2" fill="#173349" stroke="none" text-anchor="start">+0.08 / 0</text>
+<text transform="translate(222 129) rotate(0)" font-size="3.2" fill="#173349" stroke="none" text-anchor="start">X 55 / 135</text>
+<text transform="translate(222 135) rotate(0)" font-size="3.2" fill="#173349" stroke="none" text-anchor="start">Y 8 / 106</text>
+<text transform="translate(222 141) rotate(0)" font-size="3.2" fill="#173349" stroke="none" text-anchor="start">SO-M3-10ZI</text>
+<text transform="translate(36 171) rotate(0)" font-size="3.2" fill="#00716c" stroke="none" text-anchor="start">GALVANIZED STEEL   /   t 1.0    •    FORMED DIMENSIONS</text>
+<text transform="translate(36 177) rotate(0)" font-size="3.2" fill="#173349" stroke="none" text-anchor="start">Local coordinates from lower left of main view.   X right, Y up.</text>
+<text transform="translate(36 183) rotate(0)" font-size="3.2" fill="#173349" stroke="none" text-anchor="start">Assembly origin   X 0   Y 9.7   Z 1.7 (outer face)</text>
+</svg>

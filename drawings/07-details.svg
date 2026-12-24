@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="297mm" height="210mm" viewBox="0 0 297 210" font-family="Helvetica,Arial,sans-serif" fill="none" stroke="#173349" stroke-width=".35">
+<rect x="0" y="0" width="297" height="210" fill="white" stroke="none"/>
+<text transform="translate(10 12) rotate(0)" font-size="5.3" fill="#163047" stroke="none" text-anchor="start">500 SERIES   /   DETAILS    /    CONTACTS AND FORMED CORNERS</text>
+<text transform="translate(285 12) rotate(0)" font-size="3.4" fill="#00716c" stroke="none" text-anchor="end">MM     /     A.5      •      M07</text>
+<path d="M10 17L287 17" stroke="#00716c" stroke-width="0.6"/>
+<path d="M10 193L287 193" stroke="#173349" stroke-width="0.32"/>
+<text transform="translate(10 201) rotate(0)" font-size="2.9" fill="#163047" stroke="none" text-anchor="start">MECHANICAL REFERENCE    /    NOMINAL DIMENSIONS    •    mm    /    A4    /    1:1 AT 100% UNLESS NOTED</text>
+<text transform="translate(287 201) rotate(0)" font-size="3" fill="#163047" stroke="none" text-anchor="end">2026-12-24</text>
+<text transform="translate(14 29) rotate(0)" font-size="3.7" fill="#163047" stroke="none" text-anchor="start">A    /    CARD EDGE    8:1</text>
+<path d="M15 44H35V62H111L123 74V164H15" fill="#eff7f5"/>
+<rect x="61.4" y="78.92960000000001" width="61.6" height="22.352" fill="#f2d798" stroke="#173349"/>
+<path d="M40 90.10560000000001L148 90.10560000000001" stroke="#00716c" stroke-width=".16" stroke-dasharray="6 1 1 1"/>
+<text transform="translate(48 88.10560000000001) rotate(0)" font-size="3.25" fill="#163047" stroke="none" text-anchor="start">1</text>
+<rect x="61.4" y="110.62880000000001" width="61.6" height="22.352" fill="#f2d798" stroke="#173349"/>
+<path d="M40 121.80480000000001L148 121.80480000000001" stroke="#00716c" stroke-width=".16" stroke-dasharray="6 1 1 1"/>
+<text transform="translate(48 119.80480000000001) rotate(0)" font-size="3.25" fill="#163047" stroke="none" text-anchor="start">2</text>
+<rect x="61.4" y="142.32800000000003" width="61.6" height="22.352" fill="#f2d798" stroke="#173349"/>
+<path d="M40 153.50400000000002L148 153.50400000000002" stroke="#00716c" stroke-width=".16" stroke-dasharray="6 1 1 1"/>
+<text transform="translate(48 151.50400000000002) rotate(0)" font-size="3.25" fill="#163047" stroke="none" text-anchor="start">3</text>
+<path d="M35 62L35 38" stroke="#00716c" stroke-width="0.19"/>
+<path d="M34 40L36 38" stroke="#00716c" stroke-width="0.19"/>
+<path d="M123 62L123 38" stroke="#00716c" stroke-width="0.19"/>
+<path d="M122 40L124 38" stroke="#00716c" stroke-width="0.19"/>
+<path d="M35 39L123 39" stroke="#00716c" stroke-width="0.19"/>
+<text transform="translate(79.0 37.7) rotate(0)" font-size="3" fill="#00716c" stroke="none" text-anchor="middle">11</text>
+<path d="M61.4 79L61.4 51" stroke="#00716c" stroke-width="0.19"/>
+<path d="M60.4 53L62.4 51" stroke="#00716c" stroke-width="0.19"/>
+<path d="M123 79L123 51" stroke="#00716c" stroke-width="0.19"/>
+<path d="M122 53L124 51" stroke="#00716c" stroke-width="0.19"/>
+<path d="M61.4 52L123 52" stroke="#00716c" stroke-width="0.19"/>
+<text transform="translate(92.2 50.7) rotate(0)" font-size="3" fill="#00716c" stroke="none" text-anchor="middle">7.7</text>
+<path d="M111 62L139 62" stroke="#00716c" stroke-width="0.19"/>
+<path d="M139 61L137 63" stroke="#00716c" stroke-width="0.19"/>
+<path d="M111 90.1056L139 90.1056" stroke="#00716c" stroke-width="0.19"/>
+<path d="M139 89.1056L137 91.1056" stroke="#00716c" stroke-width="0.19"/>
+<path d="M138 62L138 90.1056" stroke="#00716c" stroke-width="0.19"/>
+<text transform="translate(136.7 76.05279999999999) rotate(-90)" font-size="3" fill="#00716c" stroke="none" text-anchor="middle">3.5132</text>
+<path d="M123 90.1056L139 90.1056" stroke="#00716c" stroke-width="0.19"/>
+<path d="M139 89.1056L137 91.1056" stroke="#00716c" stroke-width="0.19"/>
+<path d="M123 121.8048L139 121.8048" stroke="#00716c" stroke-width="0.19"/>
+<path d="M139 120.8048L137 122.8048" stroke="#00716c" stroke-width="0.19"/>
+<path d="M138 90.1056L138 121.8048" stroke="#00716c" stroke-width="0.19"/>
+<text transform="translate(136.7 105.95519999999999) rotate(-90)" font-size="3" fill="#00716c" stroke="none" text-anchor="middle">14× 3.9624</text>
+<path d="M123 142.328L139 142.328" stroke="#00716c" stroke-width="0.19"/>
+<path d="M139 141.328L137 143.328" stroke="#00716c" stroke-width="0.19"/>
+<path d="M123 164.68L139 164.68" stroke="#00716c" stroke-width="0.19"/>
+<path d="M139 163.68L137 165.68" stroke="#00716c" stroke-width="0.19"/>
+<path d="M138 142.328L138 164.68" stroke="#00716c" stroke-width="0.19"/>
+<text transform="translate(136.7 153.50400000000002) rotate(-90)" font-size="3" fill="#00716c" stroke="none" text-anchor="middle">2.794</text>
+<path d="M117 68L129 60" stroke="#00716c" stroke-width="0.22"/>
+<path d="M129 60L134 60" stroke="#00716c" stroke-width="0.22"/>
+<circle cx="117" cy="68" r=".52" fill="#00716c" stroke="none"/>
+<text transform="translate(135 61) rotate(0)" font-size="3" fill="#00716c" stroke="none" text-anchor="start">C1.5</text>
+<text transform="translate(16 180) rotate(0)" font-size="3" fill="#163047" stroke="none" text-anchor="start">PIN 1 AT TOP    /    15 CONTACTS    /    DIMENSIONS IN BOARD PLANE</text>
+<path d="M158 25L158 187" stroke="#a7bbc5" stroke-width="0.2"/>
+<text transform="translate(166 29) rotate(0)" font-size="3.7" fill="#163047" stroke="none" text-anchor="start">B    /    TRAY FLANGE    6:1</text>
+<path d="M178 120H248V114H178.8 A4.8 4.8 0 0 1 174 109.2V48H168V109.2 A10.8 10.8 0 0 0 178.8 120Z" fill="#dae7eb"/>
+<rect x="167" y="67.8" width="8" height="20.4" fill="white" stroke="none"/>
+<path d="M168 67.8L174 67.8" stroke="#173349" stroke-width="0.32"/>
+<path d="M168 88.2L174 88.2" stroke="#173349" stroke-width="0.32"/>
+<path d="M163 78L279 78" stroke="#00716c" stroke-width=".16" stroke-dasharray="6 1 1 1"/>
+<path d="M174 48L280 48" stroke="#00716c" stroke-width="0.19"/>
+<path d="M280 47L278 49" stroke="#00716c" stroke-width="0.19"/>
+<path d="M174 120L280 120" stroke="#00716c" stroke-width="0.19"/>
+<path d="M280 119L278 121" stroke="#00716c" stroke-width="0.19"/>
+<path d="M279 48L279 120" stroke="#00716c" stroke-width="0.19"/>
+<text transform="translate(277.7 84.0) rotate(-90)" font-size="3" fill="#00716c" stroke="none" text-anchor="middle">12</text>
+<path d="M248 78L264 78" stroke="#00716c" stroke-width="0.19"/>
+<path d="M264 77L262 79" stroke="#00716c" stroke-width="0.19"/>
+<path d="M248 120L264 120" stroke="#00716c" stroke-width="0.19"/>
+<path d="M264 119L262 121" stroke="#00716c" stroke-width="0.19"/>
+<path d="M263 78L263 120" stroke="#00716c" stroke-width="0.19"/>
+<text transform="translate(261.7 99.0) rotate(-90)" font-size="3" fill="#00716c" stroke="none" text-anchor="middle">7</text>
+<path d="M174 67.8L198 67.8" stroke="#00716c" stroke-width="0.19"/>
+<path d="M198 66.8L196 68.8" stroke="#00716c" stroke-width="0.19"/>
+<path d="M174 88.2L198 88.2" stroke="#00716c" stroke-width="0.19"/>
+<path d="M198 87.2L196 89.2" stroke="#00716c" stroke-width="0.19"/>
+<path d="M197 67.8L197 88.2" stroke="#00716c" stroke-width="0.19"/>
+<text transform="translate(195.7 78.0) rotate(-90)" font-size="3" fill="#00716c" stroke="none" text-anchor="middle">Ø3.4</text>
+<path d="M168 48L168 38" stroke="#00716c" stroke-width="0.19"/>
+<path d="M167 40L169 38" stroke="#00716c" stroke-width="0.19"/>
+<path d="M174 48L174 38" stroke="#00716c" stroke-width="0.19"/>
+<path d="M173 40L175 38" stroke="#00716c" stroke-width="0.19"/>
+<path d="M168 39L174 39" stroke="#00716c" stroke-width="0.19"/>
+<text transform="translate(171.0 37.7) rotate(0)" font-size="3" fill="#00716c" stroke="none" text-anchor="middle">1</text>
+<path d="M175.4 112.6L200 100" stroke="#00716c" stroke-width="0.22"/>
+<path d="M200 100L205 100" stroke="#00716c" stroke-width="0.22"/>
+<circle cx="175.4" cy="112.6" r=".52" fill="#00716c" stroke="none"/>
+<text transform="translate(206 101) rotate(0)" font-size="3" fill="#00716c" stroke="none" text-anchor="start">R0.8</text>
+<path d="M171.2 116.8L191 134" stroke="#00716c" stroke-width="0.22"/>
+<path d="M191 134L196 134" stroke="#00716c" stroke-width="0.22"/>
+<circle cx="171.2" cy="116.8" r=".52" fill="#00716c" stroke="none"/>
+<text transform="translate(197 135) rotate(0)" font-size="3" fill="#00716c" stroke="none" text-anchor="start">R1.8</text>
+<text transform="translate(167 148) rotate(0)" font-size="3.3" fill="#00716c" stroke="none" text-anchor="start">90°    /    SECTION AT FLANGE HOLE</text>
+<text transform="translate(167 162) rotate(0)" font-size="3.2" fill="#00716c" stroke="none" text-anchor="start">FORMED DIMENSIONS</text>
+<text transform="translate(167 168) rotate(0)" font-size="3.2" fill="#173349" stroke="none" text-anchor="start">Same radii for both lid bends.</text>
+<text transform="translate(167 174) rotate(0)" font-size="3.2" fill="#173349" stroke="none" text-anchor="start">Flange hole measured from tray outer face.</text>
+</svg>

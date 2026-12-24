@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="297mm" height="210mm" viewBox="0 0 297 210" font-family="Helvetica,Arial,sans-serif" fill="none" stroke="#173349" stroke-width=".35">
+<rect x="0" y="0" width="297" height="210" fill="white" stroke="none"/>
+<text transform="translate(10 12) rotate(0)" font-size="5.3" fill="#163047" stroke="none" text-anchor="start">500 SERIES   /   LID</text>
+<text transform="translate(285 12) rotate(0)" font-size="3.4" fill="#00716c" stroke="none" text-anchor="end">MM     /     A.5      •      M03</text>
+<path d="M10 17L287 17" stroke="#00716c" stroke-width="0.6"/>
+<path d="M10 193L287 193" stroke="#173349" stroke-width="0.32"/>
+<text transform="translate(10 201) rotate(0)" font-size="2.9" fill="#163047" stroke="none" text-anchor="start">MECHANICAL REFERENCE    /    NOMINAL DIMENSIONS    •    mm    /    A4    /    1:1 AT 100% UNLESS NOTED</text>
+<text transform="translate(287 201) rotate(0)" font-size="3" fill="#163047" stroke="none" text-anchor="end">2026-12-24</text>
+<rect x="36" y="44" width="140" height="114" fill="none" stroke="#173349"/>
+<path d="M36 45.8L176 45.8" stroke="#00716c" stroke-width="0.2"/>
+<path d="M36 156.2L176 156.2" stroke="#00716c" stroke-width="0.2"/>
+<circle cx="89" cy="52" r="1.7" fill="white"/>
+<path d="M86.3 52L91.7 52" stroke="#00716c" stroke-width="0.16"/>
+<path d="M89 49.3L89 54.7" stroke="#00716c" stroke-width="0.16"/>
+<circle cx="89" cy="150" r="1.7" fill="white"/>
+<path d="M86.3 150L91.7 150" stroke="#00716c" stroke-width="0.16"/>
+<path d="M89 147.3L89 152.7" stroke="#00716c" stroke-width="0.16"/>
+<circle cx="169" cy="52" r="1.7" fill="white"/>
+<path d="M166.3 52L171.7 52" stroke="#00716c" stroke-width="0.16"/>
+<path d="M169 49.3L169 54.7" stroke="#00716c" stroke-width="0.16"/>
+<circle cx="169" cy="150" r="1.7" fill="white"/>
+<path d="M166.3 150L171.7 150" stroke="#00716c" stroke-width="0.16"/>
+<path d="M169 147.3L169 152.7" stroke="#00716c" stroke-width="0.16"/>
+<path d="M36 44L36 24" stroke="#00716c" stroke-width="0.19"/>
+<path d="M35 26L37 24" stroke="#00716c" stroke-width="0.19"/>
+<path d="M176 44L176 24" stroke="#00716c" stroke-width="0.19"/>
+<path d="M175 26L177 24" stroke="#00716c" stroke-width="0.19"/>
+<path d="M36 25L176 25" stroke="#00716c" stroke-width="0.19"/>
+<text transform="translate(106.0 23.7) rotate(0)" font-size="3" fill="#00716c" stroke="none" text-anchor="middle">140</text>
+<path d="M36 44L36 34" stroke="#00716c" stroke-width="0.19"/>
+<path d="M35 36L37 34" stroke="#00716c" stroke-width="0.19"/>
+<path d="M89 44L89 34" stroke="#00716c" stroke-width="0.19"/>
+<path d="M88 36L90 34" stroke="#00716c" stroke-width="0.19"/>
+<path d="M36 35L89 35" stroke="#00716c" stroke-width="0.19"/>
+<text transform="translate(62.5 33.7) rotate(0)" font-size="3" fill="#00716c" stroke="none" text-anchor="middle">53</text>
+<path d="M89 44L89 34" stroke="#00716c" stroke-width="0.19"/>
+<path d="M88 36L90 34" stroke="#00716c" stroke-width="0.19"/>
+<path d="M169 44L169 34" stroke="#00716c" stroke-width="0.19"/>
+<path d="M168 36L170 34" stroke="#00716c" stroke-width="0.19"/>
+<path d="M89 35L169 35" stroke="#00716c" stroke-width="0.19"/>
+<text transform="translate(129.0 33.7) rotate(0)" font-size="3" fill="#00716c" stroke="none" text-anchor="middle">80</text>
+<path d="M36 44L13 44" stroke="#00716c" stroke-width="0.19"/>
+<path d="M15 43L13 45" stroke="#00716c" stroke-width="0.19"/>
+<path d="M36 158L13 158" stroke="#00716c" stroke-width="0.19"/>
+<path d="M15 157L13 159" stroke="#00716c" stroke-width="0.19"/>
+<path d="M14 44L14 158" stroke="#00716c" stroke-width="0.19"/>
+<text transform="translate(12.7 101.0) rotate(-90)" font-size="3" fill="#00716c" stroke="none" text-anchor="middle">114</text>
+<path d="M36 52L24 52" stroke="#00716c" stroke-width="0.19"/>
+<path d="M26 51L24 53" stroke="#00716c" stroke-width="0.19"/>
+<path d="M36 150L24 150" stroke="#00716c" stroke-width="0.19"/>
+<path d="M26 149L24 151" stroke="#00716c" stroke-width="0.19"/>
+<path d="M25 52L25 150" stroke="#00716c" stroke-width="0.19"/>
+<text transform="translate(23.7 101.0) rotate(-90)" font-size="3" fill="#00716c" stroke="none" text-anchor="middle">98</text>
+<path d="M36 150L24 150" stroke="#00716c" stroke-width="0.19"/>
+<path d="M26 149L24 151" stroke="#00716c" stroke-width="0.19"/>
+<path d="M36 158L24 158" stroke="#00716c" stroke-width="0.19"/>
+<path d="M26 157L24 159" stroke="#00716c" stroke-width="0.19"/>
+<path d="M25 150L25 158" stroke="#00716c" stroke-width="0.19"/>
+<text transform="translate(23.7 154.0) rotate(-90)" font-size="3" fill="#00716c" stroke="none" text-anchor="middle">8</text>
+<path d="M89 35L89 52" stroke="#00716c" stroke-width="0.16"/>
+<path d="M169 35L169 52" stroke="#00716c" stroke-width="0.16"/>
+<path d="M25 52L89 52" stroke="#00716c" stroke-width="0.16"/>
+<path d="M25 150L89 150" stroke="#00716c" stroke-width="0.16"/>
+<path d="M169 150L169 165" stroke="#00716c" stroke-width="0.19"/>
+<path d="M168 165L170 163" stroke="#00716c" stroke-width="0.19"/>
+<path d="M176 150L176 165" stroke="#00716c" stroke-width="0.19"/>
+<path d="M175 165L177 163" stroke="#00716c" stroke-width="0.19"/>
+<path d="M169 164L176 164" stroke="#00716c" stroke-width="0.19"/>
+<text transform="translate(172.5 162.7) rotate(0)" font-size="3" fill="#00716c" stroke="none" text-anchor="middle">(7)</text>
+<path d="M90.2 53.2L110 74" stroke="#00716c" stroke-width="0.22"/>
+<path d="M110 74L115 74" stroke="#00716c" stroke-width="0.22"/>
+<circle cx="90.2" cy="53.2" r=".52" fill="#00716c" stroke="none"/>
+<text transform="translate(116 75) rotate(0)" font-size="3" fill="#00716c" stroke="none" text-anchor="start">4× Ø3.4</text>
+<path d="M218 44H188.8 A1.8 1.8 0 0 0 187 45.8V156.2 A1.8 1.8 0 0 0 188.8 158 H218 V157 H188.8 A0.8 0.8 0 0 1 188 156.2 V45.8 A0.8 0.8 0 0 1 188.8 45 H218Z" fill="#dae7eb"/>
+<path d="M187 44L187 34" stroke="#00716c" stroke-width="0.19"/>
+<path d="M186 36L188 34" stroke="#00716c" stroke-width="0.19"/>
+<path d="M218 44L218 34" stroke="#00716c" stroke-width="0.19"/>
+<path d="M217 36L219 34" stroke="#00716c" stroke-width="0.19"/>
+<path d="M187 35L218 35" stroke="#00716c" stroke-width="0.19"/>
+<text transform="translate(202.5 33.7) rotate(0)" font-size="3" fill="#00716c" stroke="none" text-anchor="middle">31</text>
+<path d="M218 45L213 45" stroke="#00716c" stroke-width="0.19"/>
+<path d="M215 44L213 46" stroke="#00716c" stroke-width="0.19"/>
+<path d="M218 157L213 157" stroke="#00716c" stroke-width="0.19"/>
+<path d="M215 156L213 158" stroke="#00716c" stroke-width="0.19"/>
+<path d="M214 45L214 157" stroke="#00716c" stroke-width="0.19"/>
+<text transform="translate(212.7 101.0) rotate(-90)" font-size="3" fill="#00716c" stroke="none" text-anchor="middle">(112)</text>
+<path d="M188 107L194 90" stroke="#00716c" stroke-width="0.22"/>
+<path d="M194 90L199 90" stroke="#00716c" stroke-width="0.22"/>
+<circle cx="188" cy="107" r=".52" fill="#00716c" stroke="none"/>
+<text transform="translate(200 91) rotate(0)" font-size="3" fill="#00716c" stroke="none" text-anchor="start">t 1</text>
+<path d="M187.55 44.5L195 57" stroke="#00716c" stroke-width="0.22"/>
+<path d="M195 57L200 57" stroke="#00716c" stroke-width="0.22"/>
+<circle cx="187.55" cy="44.5" r=".52" fill="#00716c" stroke="none"/>
+<text transform="translate(201 58) rotate(0)" font-size="3" fill="#00716c" stroke="none" text-anchor="start">R1.8</text>
+<text transform="translate(225 50) rotate(0)" font-size="3.2" fill="#00716c" stroke="none" text-anchor="start">FRONT VIEW</text>
+<text transform="translate(225 56) rotate(0)" font-size="3.2" fill="#173349" stroke="none" text-anchor="start">3 × 90°</text>
+<text transform="translate(225 62) rotate(0)" font-size="3.2" fill="#173349" stroke="none" text-anchor="start">R0.8 IN</text>
+<text transform="translate(225 68) rotate(0)" font-size="3.2" fill="#173349" stroke="none" text-anchor="start">R1.8 OUT</text>
+<text transform="translate(225 91) rotate(0)" font-size="3.2" fill="#00716c" stroke="none" text-anchor="start">4 × Ø3.4 THRU</text>
+<text transform="translate(225 97) rotate(0)" font-size="3.2" fill="#173349" stroke="none" text-anchor="start">X 53 / 133</text>
+<text transform="translate(225 103) rotate(0)" font-size="3.2" fill="#173349" stroke="none" text-anchor="start">Y 8 / 106</text>
+<text transform="translate(225 113) rotate(0)" font-size="3.2" fill="#00716c" stroke="none" text-anchor="start">4 × M3 × 28 LOW HEAD</text>
+<text transform="translate(225 119) rotate(0)" font-size="3.2" fill="#173349" stroke="none" text-anchor="start">Ø6 × 1    /    NO COUNTERSINK</text>
+<path d="M174.2 47L174.2 155" stroke="#173349" stroke-width="0.32"/>
+<rect x="174" y="46" width="2.2" height="1" fill="white" stroke="none"/>
+<path d="M174 46L176 46" stroke="#173349" stroke-width="0.32"/>
+<path d="M174 46L174 47" stroke="#173349" stroke-width="0.32"/>
+<path d="M174 47L176 47" stroke="#173349" stroke-width="0.32"/>
+<rect x="174" y="155" width="2.2" height="1" fill="white" stroke="none"/>
+<path d="M174 155L176 155" stroke="#173349" stroke-width="0.32"/>
+<path d="M174 155L174 156" stroke="#173349" stroke-width="0.32"/>
+<path d="M174 156L176 156" stroke="#173349" stroke-width="0.32"/>
+<path d="M174.2 107L122 115" stroke="#00716c" stroke-width="0.22"/>
+<text transform="translate(87 116) rotate(0)" font-size="3" fill="#00716c" stroke="none" text-anchor="start">REAR BEND / M08</text>
+<text transform="translate(225 158) rotate(0)" font-size="3.2" fill="#00716c" stroke="none" text-anchor="start">REAR RETURN</text>
+<text transform="translate(225 164) rotate(0)" font-size="3.2" fill="#173349" stroke="none" text-anchor="start">12 × 108    /    M08</text>
+<text transform="translate(225 132) rotate(0)" font-size="3.2" fill="#00716c" stroke="none" text-anchor="start">WALL GAP</text>
+<text transform="translate(225 138) rotate(0)" font-size="3.2" fill="#173349" stroke="none" text-anchor="start">0.6 to tray</text>
+<text transform="translate(225 144) rotate(0)" font-size="3.2" fill="#173349" stroke="none" text-anchor="start">20 spacer to PCB</text>
+<text transform="translate(36 171) rotate(0)" font-size="3.2" fill="#00716c" stroke="none" text-anchor="start">GALVANIZED STEEL   /   t 1.0    •    FORMED DIMENSIONS</text>
+<text transform="translate(36 177) rotate(0)" font-size="3.2" fill="#173349" stroke="none" text-anchor="start">Local coordinates from lower left of main view.   X right, Y up.</text>
+<text transform="translate(36 183) rotate(0)" font-size="3.2" fill="#173349" stroke="none" text-anchor="start">Assembly origin   X 2.0   Y 9.7   Z 34.3 (outer face)</text>
+</svg>
